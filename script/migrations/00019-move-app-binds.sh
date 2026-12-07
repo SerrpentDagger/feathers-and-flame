@@ -11,7 +11,7 @@ echo
 
 gum style --foreground="$FEATHER_WARNING" --bold "Application keybinds are being moved into userspace."
 echo
-echo "Keybinds for launching browsers, Gimp, FreeTube, and LocalSend were moved to the file:"
+echo "Keybinds for launching browsers, terminal, Vim, Gimp, FreeTube, and LocalSend were moved to the file:"
 echo "  $moved_file"
 echo
 echo "You can either manually copy them from there into your existing niri/cfg/keybinds.kdl and delete the new file,"

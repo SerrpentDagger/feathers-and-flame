@@ -23,6 +23,10 @@ binds {
 	Mod+B            repeat=false hotkey-overlay-title="Open Browser							( <span background=\"#303030\"><tt>+Shift</tt></span>: Private )" { spawn "~/.local/share/applications/start-mullvad-browser.desktop"; }
 	Mod+Shift+B      repeat=false hotkey-overlay-title=null                       { spawn "~/.local/share/applications/start-tor-browser.desktop"; }
 
+	// Terminal
+	Mod+Return       repeat=false hotkey-overlay-title="Open Terminal"            { spawn "alacritty"; }
+	Mod+N            repeat=false hotkey-overlay-title="Open LazyVim"             { spawn-sh "alacritty -e nvim"; }
+
 	// ─── Misc Applications ───
 	Mod+Shift+Ctrl+G repeat=false hotkey-overlay-title="Open Gimp"                { spawn "gimp"; }
 	Mod+Y            repeat=false hotkey-overlay-title="Open FreeTube YT-viewer"  { spawn "freetube"; }

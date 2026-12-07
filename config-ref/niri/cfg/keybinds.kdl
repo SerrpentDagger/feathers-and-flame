@@ -65,7 +65,6 @@ binds {
 	Mod+Alt+C        repeat=false hotkey-overlay-title=null                           { spawn-sh "bash /home/serpent/.local/share/feathers-and-flame/script/cmd/hot-rules.sh mass-screenshot && notify-send 'Toggled Mass-Screenshot Binding'"; }
 
 	// ────── Applications ──────
-	Mod+Return       repeat=false hotkey-overlay-title="Open Terminal"            { spawn "alacritty"; }
 	Mod+Space        repeat=false hotkey-overlay-title="<b>Open App Launcher</b>" { spawn-sh "noctalia msg panel-toggle launcher"; }
 	Mod+Shift+O      repeat=false hotkey-overlay-title="Lock Screen"              { spawn-sh "noctalia msg session lock"; }
 	Mod+Escape       repeat=false hotkey-overlay-title="Session Menu"             { spawn-sh "noctalia msg panel-toggle session"; }
@@ -80,7 +79,6 @@ binds {
 	Mod+Shift+G      repeat=false hotkey-overlay-title=null           { spawn-sh "alacritty -e nvtop"; }
 
 	xF86Calculator   repeat=false                                     { spawn-sh "gnome-calculator"; }
-	Mod+N            repeat=false hotkey-overlay-title="Open LazyVim" { spawn-sh "alacritty -e nvim"; }
 
 	// ─── Media Controls ───
 	XF86AudioRaiseVolume       allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }
