@@ -1,6 +1,6 @@
 #!/bin/bash
 
-gum style --bold --foreground="#DDDD44" "Installing Browser..."
+gum style --bold --foreground="$FEATHER_WARNING" "Installing Browser..."
 source "$HOME/.local/share/feathers-and-flame/vars.sh"
 
 tor_version="15.0.22"
@@ -10,13 +10,13 @@ pending_name="Mullvad"
 if [[ "tor" == "$1" ]]; then
 	tor_link="https://download.torproject.org/tor-browser-for-desktop"
 	html_text="$(curl -fsSL "$tor_link")"
-	tor_version=$(echo "$html_text" | grep "GNU/Linux" | grep -Po -m 1 "tor-browser-linux-x86_64-\\K\\d\\d\\.\\d+\\.\\d+" || echo "$tor_version")
+	tor_version=$(echo "$html_text" | grep "GNU/Linux" | grep -Po -m 1 "tor-browser-linux-x86_64-\\K\\d\\d\\.\\d+\\.\\d+" || true)
 	dl_link="https://www.torproject.org/dist/torbrowser/$tor_version/tor-browser-linux-x86_64-$tor_version.tar.xz"
 	app_name="tor"
 	pending_name="Tor"
 	if [[ -z "$tor_version" ]]; then
-		echo "Unable to determine Tor version for download. Skipping."
-		return 1
+		gum style --bold --foreground="$FEATHER_WARNING" "Unable to determine Tor version for download. Skipping."
+		return 0
 	fi
 fi
 
