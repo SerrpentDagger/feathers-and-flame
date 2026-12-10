@@ -15,6 +15,7 @@ if [[ "generate" == "$1" ]]; then
 			"Mullvad Browser: A reasonably private browser for daily use" \
 			"Tor Browser: The anonymous browser" \
 			"AppImage Launcher: A simple TUI to start AppImages from the system launcher." \
+			"Bonsai Screensaver: A procedurally generated ASCII bonsai tree screensaver." \
 			"TLP: Advanced power management (Sometimes better battery life for laptops)" \
 			"Gamemode: Run games with performance optimisations using the gamemoderun command" \
 			"Desktop Entries: Set up application menu and hide supurfluous entries" \
