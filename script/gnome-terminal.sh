@@ -14,6 +14,7 @@ if ! [[ -d "./$wd_name" ]]; then
 	echo "Failed to clone $wd_name! Exiting."
 	exit 1
 fi
+cd "$wd_name" || exit 1
 
 make
 sudo make install-nautilus schema
