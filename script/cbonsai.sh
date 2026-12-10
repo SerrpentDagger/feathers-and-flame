@@ -1,6 +1,6 @@
 #!/bin/bash
 
-gum style --bold --foreground="#DDDD44" "Installing SDDM Theme..."
+gum style --bold --foreground="#DDDD44" "Installing Bonsai Screensaver..."
 source "$HOME/.local/share/feathers-and-flame/vars.sh"
 
 repo_url="https://github.com/SerrpentDagger/ff-cbonsai"
@@ -20,4 +20,4 @@ sudo make install
 # Remove temp download
 source "$FEATHERH/tmp-clear.sh"
 
-source "$FEATHERH/sel-comps.sh" --pending remove "SDDM Theme"
+source "$FEATHERH/sel-comps.sh" --pending remove "Bonsai Screensaver"
