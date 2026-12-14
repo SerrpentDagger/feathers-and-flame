@@ -61,7 +61,8 @@ binds {
 
 	// ─── Hot-Rules ───
 	Mod+Alt+D        repeat=false hotkey-overlay-title="Toggle laptop-monitor on/off" { spawn-sh "bash /home/serpent/.local/share/feathers-and-flame/script/cmd/hot-rules.sh hdmi-only"; }
-	Mod+Alt+T        repeat=false hotkey-overlay-title="Toggle global transparency"   { spawn-sh "bash /home/serpent/.local/share/feathers-and-flame/script/cmd/hot-rules.sh transparency"; }
+	Mod+Alt+T        repeat=false hotkey-overlay-title="Toggle window transparency				( <span background=\"#303030\"><tt>+Shift</tt></span>: Global )"   { toggle-window-rule-opacity; }
+	Mod+Alt+Shift+T  repeat=false hotkey-overlay-title=null                           { spawn-sh "bash /home/serpent/.local/share/feathers-and-flame/script/cmd/hot-rules.sh transparency"; }
 	Mod+Alt+C        repeat=false hotkey-overlay-title=null                           { spawn-sh "bash /home/serpent/.local/share/feathers-and-flame/script/cmd/hot-rules.sh mass-screenshot && notify-send 'Toggled Mass-Screenshot Binding'"; }
 
 	// ────── Applications ──────
